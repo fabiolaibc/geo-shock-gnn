@@ -1,0 +1,95 @@
+u,v,line,mode
+CNL,HST,Phoenix Park link,rail
+CNL,DLR,South East,rail
+DLR,BRY,South East,rail
+BRY,GST,South East,rail
+GST,WLW,South East,rail
+WLW,RDM,South East,rail
+RDM,ARK,South East,rail
+ARK,GOR,South East,rail
+GOR,ECY,South East,rail
+ECY,WFD,South East,rail
+WFD,RLS,South East,rail
+RLS,RLE,South East,rail
+CNL,HWJ,Northern,rail
+HWJ,MLH,Northern,rail
+MLH,DNB,Northern,rail
+DNB,BBG,Northern,rail
+BBG,DGH,Northern,rail
+DGH,DDK,Northern,rail
+CNL,MYN,Sligo,rail
+MYN,ENF,Sligo,rail
+ENF,MLG,Sligo,rail
+MLG,EDG,Sligo,rail
+EDG,LFD,Sligo,rail
+LFD,DMD,Sligo,rail
+DMD,CKS,Sligo,rail
+CKS,BYL,Sligo,rail
+BYL,BMT,Sligo,rail
+BMT,COL,Sligo,rail
+COL,SLG,Sligo,rail
+HST,HZL,Cork,rail
+HZL,SLN,Cork,rail
+SLN,NBG,Cork,rail
+NBG,KDR,Cork,rail
+KDR,MNV,Cork,rail
+MNV,PTA,Cork,rail
+PTA,PTL,Cork,rail
+PTL,BBY,Cork,rail
+BBY,TMP,Cork,rail
+TMP,THU,Cork,rail
+THU,LMJ,Cork,rail
+LMJ,CVL,Cork,rail
+CVL,MLW,Cork,rail
+MLW,CRK,Cork,rail
+CRK,GLT,Cork commuter,rail
+GLT,COB,Cork commuter,rail
+GLT,MDN,Cork commuter,rail
+MLW,BTR,Tralee,rail
+BTR,MLS,Tralee,rail
+MLS,RMR,Tralee,rail
+RMR,KLR,Tralee,rail
+KLR,FFR,Tralee,rail
+FFR,TRL,Tralee,rail
+LMJ,TIP,Waterford,rail
+TIP,CHR,Waterford,rail
+CHR,CLM,Waterford,rail
+CLM,CKR,Waterford,rail
+CKR,WTF,Waterford,rail
+LMJ,LMK,Limerick,rail
+BBY,RSC,Nenagh,rail
+RSC,CJD,Nenagh,rail
+CJD,NNG,Nenagh,rail
+NNG,BHL,Nenagh,rail
+BHL,CCN,Nenagh,rail
+CCN,LMK,Nenagh,rail
+LMK,SMB,Western Rail Corridor,rail
+SMB,ENS,Western Rail Corridor,rail
+ENS,GRT,Western Rail Corridor,rail
+GRT,ARH,Western Rail Corridor,rail
+ARH,ATY,Western Rail Corridor,rail
+PTA,TLM,Galway/Westport,rail
+TLM,CLR,Galway/Westport,rail
+CLR,ATH,Galway/Westport,rail
+ATH,BSL,Galway,rail
+BSL,WLN,Galway,rail
+WLN,ATM,Galway,rail
+ATM,ATY,Galway,rail
+ATY,ORN,Galway,rail
+ORN,GWY,Galway,rail
+ATH,RSM,Westport,rail
+RSM,CSR,Westport,rail
+CSR,BHS,Westport,rail
+BHS,CLA,Westport,rail
+CLA,MNJ,Westport,rail
+MNJ,CBR,Westport,rail
+CBR,WPT,Westport,rail
+MNJ,FXF,Ballina,rail
+FXF,BLA,Ballina,rail
+KDR,ATHY,Waterford-Kilkenny,rail
+ATHY,CLW,Waterford-Kilkenny,rail
+CLW,MBG,Waterford-Kilkenny,rail
+MBG,KKY,Waterford-Kilkenny,rail
+KKY,TMT,Waterford-Kilkenny,rail
+TMT,WTF,Waterford-Kilkenny,rail
+CNL,HST,Luas Red Line transfer,urban_transfer

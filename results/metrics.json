@@ -1,0 +1,113 @@
+{
+  "config": {
+    "train": 4000,
+    "test": 1000,
+    "epochs": 120,
+    "seed": 0
+  },
+  "n_stations": 91,
+  "n_links": 94,
+  "network_km": 1741.999270862606,
+  "epochs_run": {
+    "gnn": 39,
+    "mlp": 26
+  },
+  "test_same_region": {
+    "GNN": {
+      "MAE": 0.04261166602373123,
+      "R2": 0.8907774090766907,
+      "Spearman_per_scenario": 0.6663321227401166,
+      "System_impact_Spearman": 0.9905807574688827
+    },
+    "MLP_no_graph": {
+      "MAE": 0.15702761709690094,
+      "R2": 0.30264437198638916,
+      "Spearman_per_scenario": 0.505618606255707,
+      "System_impact_Spearman": 0.884265028822939
+    },
+    "Heuristic_local_failures": {
+      "MAE": 0.13465538620948792,
+      "R2": 0.056216657161712646,
+      "Spearman_per_scenario": 0.3378015210160346,
+      "System_impact_Spearman": 0.8746622357751681
+    }
+  },
+  "test_west_holdout": {
+    "GNN": {
+      "MAE": 0.022393785417079926,
+      "R2": 0.9703205823898315,
+      "Spearman_per_scenario": 0.8094568284391455,
+      "System_impact_Spearman": 0.9823390377007184
+    },
+    "MLP_no_graph": {
+      "MAE": 0.11651073396205902,
+      "R2": 0.39275896549224854,
+      "Spearman_per_scenario": 0.5571858309933176,
+      "System_impact_Spearman": 0.7262687543850537
+    },
+    "Heuristic_local_failures": {
+      "MAE": 0.041764628142118454,
+      "R2": 0.5398815870285034,
+      "Spearman_per_scenario": 0.3409062562159877,
+      "System_impact_Spearman": 0.7249877915520181
+    }
+  },
+  "link_criticality": {
+    "GNN_Spearman": 0.9861090388230728,
+    "MLP_Spearman": 0.7550953418280564,
+    "GNN_top10_overlap": 10,
+    "MLP_top10_overlap": 6
+  },
+  "backtests": {
+    "malahide_viaduct": {
+      "note": "Malahide-Donabate link out (cf. viaduct collapse, Aug 2009)",
+      "links_failed": [
+        "MLH-DNB"
+      ],
+      "system_impact_true": 0.13269956532779287,
+      "system_impact_gnn": 0.10168581433508389,
+      "station_Spearman": 0.2048574613792005,
+      "MAE": 0.021066710352897644,
+      "top5_true": [
+        "DNB",
+        "BBG",
+        "DGH",
+        "DDK",
+        "CNL"
+      ],
+      "top5_gnn": [
+        "DNB",
+        "BBG",
+        "DGH",
+        "DDK",
+        "BLA"
+      ]
+    },
+    "east_coast_storm": {
+      "note": "Illustrative coastal storm: Bray-Greystones-Wicklow links out",
+      "links_failed": [
+        "BRY-GST",
+        "GST-WLW",
+        "WLW-RDM"
+      ],
+      "system_impact_true": 0.08683148626493203,
+      "system_impact_gnn": 0.07875921649944756,
+      "station_Spearman": 0.31927981876275835,
+      "MAE": 0.021628519520163536,
+      "top5_true": [
+        "GST",
+        "WLW",
+        "RDM",
+        "ARK",
+        "GOR"
+      ],
+      "top5_gnn": [
+        "GST",
+        "WLW",
+        "RDM",
+        "ARK",
+        "GOR"
+      ]
+    }
+  }
+}

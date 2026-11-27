@@ -1,0 +1,92 @@
+station_id,name,lat,lon,pop_weight
+CNL,Dublin Connolly,53.3531,-6.2461,600
+HST,Dublin Heuston,53.3464,-6.2943,400
+DLR,Dun Laoghaire,53.2950,-6.1350,120
+HWJ,Howth Junction,53.3910,-6.1560,80
+MLH,Malahide,53.4509,-6.1544,20
+DNB,Donabate,53.4856,-6.1513,10
+BBG,Balbriggan,53.6107,-6.1820,25
+DGH,Drogheda,53.7120,-6.3350,45
+DDK,Dundalk,54.0000,-6.4130,40
+BRY,Bray,53.2040,-6.1000,33
+GST,Greystones,53.1440,-6.0630,22
+WLW,Wicklow,52.9880,-6.0530,12
+RDM,Rathdrum,52.9290,-6.2280,2
+ARK,Arklow,52.7970,-6.1600,14
+GOR,Gorey,52.6740,-6.2920,11
+ECY,Enniscorthy,52.5010,-6.5580,12
+WFD,Wexford,52.3430,-6.4630,21
+RLS,Rosslare Strand,52.2720,-6.3920,2
+RLE,Rosslare Europort,52.2530,-6.3370,5
+MYN,Maynooth,53.3810,-6.5900,17
+ENF,Enfield,53.4150,-6.8330,4
+MLG,Mullingar,53.5260,-7.3380,22
+EDG,Edgeworthstown,53.6950,-7.6080,2.5
+LFD,Longford,53.7270,-7.7960,10
+DMD,Dromod,53.8590,-7.9180,1
+CKS,Carrick-on-Shannon,53.9370,-8.1100,4
+BYL,Boyle,53.9670,-8.2990,3
+BMT,Ballymote,54.0900,-8.5150,1.5
+COL,Collooney,54.1870,-8.4920,1.5
+SLG,Sligo,54.2720,-8.4800,20
+HZL,Hazelhatch,53.3220,-6.5230,25
+SLN,Sallins,53.2470,-6.6630,6
+NBG,Newbridge,53.1850,-6.8080,24
+KDR,Kildare,53.1630,-6.9110,9
+MNV,Monasterevin,53.1420,-7.0610,4
+PTA,Portarlington,53.1460,-7.1800,9
+PTL,Portlaoise,53.0370,-7.3000,23
+BBY,Ballybrophy,52.9010,-7.6040,0.5
+TMP,Templemore,52.7940,-7.8310,5
+THU,Thurles,52.6760,-7.8120,8
+LMJ,Limerick Junction,52.5010,-8.2000,1
+CVL,Charleville,52.3550,-8.6830,4
+MLW,Mallow,52.1390,-8.6550,13
+CRK,Cork Kent,51.9020,-8.4580,220
+GLT,Glounthaune,51.9100,-8.3260,2
+COB,Cobh,51.8500,-8.2970,13
+MDN,Midleton,51.9160,-8.1720,13
+BTR,Banteer,52.1290,-8.8970,1
+MLS,Millstreet,52.0600,-9.0700,1.5
+RMR,Rathmore,52.0850,-9.2180,1
+KLR,Killarney,52.0590,-9.5040,15
+FFR,Farranfore,52.1730,-9.5530,1
+TRL,Tralee,52.2700,-9.6990,24
+TIP,Tipperary,52.4730,-8.1620,5
+CHR,Cahir,52.3750,-7.9220,4
+CLM,Clonmel,52.3610,-7.7020,18
+CKR,Carrick-on-Suir,52.3480,-7.4130,6
+WTF,Waterford,52.2660,-7.1190,60
+LMK,Limerick Colbert,52.6590,-8.6240,100
+RSC,Roscrea,52.9550,-7.7980,6
+CJD,Cloughjordan,52.9400,-8.0230,1
+NNG,Nenagh,52.8640,-8.1960,9
+BHL,Birdhill,52.7660,-8.4430,1
+CCN,Castleconnell,52.7130,-8.4970,2
+SMB,Sixmilebridge,52.7400,-8.7750,3
+ENS,Ennis,52.8390,-8.9750,27
+GRT,Gort,53.0650,-8.8160,3
+ARH,Ardrahan,53.1570,-8.8150,0.5
+ATY,Athenry,53.3010,-8.7480,5
+TLM,Tullamore,53.2700,-7.4990,15
+CLR,Clara,53.3420,-7.6130,3
+ATH,Athlone,53.4230,-7.9370,22
+BSL,Ballinasloe,53.3280,-8.2220,7
+WLN,Woodlawn,53.3480,-8.4720,0.5
+ATM,Attymon,53.3210,-8.6060,0.5
+ORN,Oranmore,53.2760,-8.9310,5
+GWY,Galway Ceannt,53.2730,-9.0470,85
+RSM,Roscommon,53.6270,-8.1950,6
+CSR,Castlerea,53.7660,-8.4900,2
+BHS,Ballyhaunis,53.7610,-8.7660,2
+CLA,Claremorris,53.7200,-8.9960,4
+MNJ,Manulla Junction,53.8300,-9.1900,0.3
+CBR,Castlebar,53.8580,-9.2960,13
+WPT,Westport,53.7960,-9.5140,6
+FXF,Foxford,53.9810,-9.1310,1.5
+BLA,Ballina,54.1150,-9.1550,10
+ATHY,Athy,52.9920,-6.9800,11
+CLW,Carlow,52.8410,-6.9240,27
+MBG,Muine Bheag,52.6960,-6.9580,3
+KKY,Kilkenny,52.6550,-7.2440,27
+TMT,Thomastown,52.5260,-7.1370,2
